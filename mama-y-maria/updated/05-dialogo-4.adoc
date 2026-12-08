@@ -8,8 +8,8 @@ ____
 
 [.discourse-part]
 _Mamá:_ María, cuando me estabas leyendo esta mañana,
-¿te acuerdas que te pedí que pararas?;
-y cuando me preguntaste por qué lo hice antes de que terminaras tu lección,
+¿te acuerdas de que te pedí que pararas?
+Y cuando me preguntaste por qué lo hice antes de que terminaras tu lección,
 yo te dije que te diría la razón en otro momento.
 ¿Quieres escucharla?
 
@@ -29,7 +29,7 @@ _Mamá:_ Entonces,
 ¿estás consciente de que estabas haciendo algo que
 me molestaba mientras leías tu lección? Veamos,
 noto que hay una pequeña consciencia de que algo está mal.
-¿Estás consiente, no es así,
+¿Estás consciente, no es así,
 de que estabas fingiendo no saber el significado de aquella u otra palabra,
 cuando te preguntaba; y que me di cuenta de tu simulación? ¿Acaso no es este el problema?
 
@@ -43,7 +43,7 @@ y no pude conseguir que hicieras lo que deseaba.
 _Mamá:_ ¡Entonces decidiste resolverlo de esta forma tan torcida!
 Bueno, mi querida, en otra ocasión, cuando desees cualquier cosa,
 pregunta de forma clara y abierta si te pueden conceder lo que pides,
-y no dejes que el oscuro y sutil espíritu te ponga
+y no dejes que el oscuro y sutil espíritu te ponga a
 hacer esta clase de artimañas para lograrlo.
 Sin embargo, creo, María, que, si tratas de recordar,
 tú y yo hemos tenido más de una vez una conversación sobre este tema.
@@ -67,7 +67,7 @@ si le prestaras más atención a la luz verdadera dentro de ti,
 que es ese sentimiento de bondad que hace que la simple idea de fingir te resulte vergonzosa.
 
 [.discourse-part]
-_María:_ ¿Cómo sabes que estoy fingiendo mamá, cuando ni yo misma lo sé?
+_María:_ ¿Cómo sabes que estoy fingiendo, mamá, cuando ni yo misma lo sé?
 
 [.discourse-part]
 _Mamá:_ Lo sabes cuando te lo señalo.
@@ -98,7 +98,7 @@ y cuando juegas a ser alguien que no eres.
 No quieres ver el mal que está en tu corazón, ¿cierto?
 
 [.discourse-part]
-_María:_ No sé mamá, me gusta verlo, pero a la vez no me gusta.
+_María:_ No sé, mamá, me gusta verlo, pero a la vez no me gusta.
 
 [.discourse-part]
 _Mamá:_ El hecho es, mi querida, que tienes dos naturalezas en ti, una buena y otra mala;
@@ -121,7 +121,7 @@ porque a veces no estoy consciente de ellas hasta que me las muestras.
 _Mamá:_ Sí, querida mía, confieso que no estás consciente.
 
 [.discourse-part]
-_María:_ Pero, mamá, me pregunto ¿por qué no estoy consciente?,
+_María:_ Pero, mamá, me pregunto por qué no estoy consciente,
 puesto que la luz buena de la que hablas está en mí, para mostrarme el mal.
 
 [.discourse-part]
@@ -136,7 +136,7 @@ que a menudo llegan a tal punto de insensibilidad,
 que no reconocen en lo absoluto que tienen esta luz.
 Como Job, aquel santo hombre, dijo de tales personas: "`Ellos son los que,
 rebeldes a la luz, nunca conocieron sus caminos, ni estuvieron en sus sendas.`"
-(capítulo 24:13.)
+(Job 24:13).
 
 [.discourse-part]
 _María:_ Mamá, mientras me hablas de esta luz verdadera, siento tanto amor por ella,
@@ -166,7 +166,7 @@ Por ejemplo, hoy estaba bastante seria, sin ganas de conversar,
 y tú hiciste varios intentos tratando de llamar mi atención, pero no pudiste lograrlo.
 Así que, para conseguirlo,
 te pusiste a fingir que no sabías el significado de aquella u otra palabra,
-y que a veces no podías encontrar el lugar donde quedaste en tu lectura,
+y que a veces no podías encontrar el lugar donde te quedaste en tu lectura,
 y cosas de ese tipo, con el único fin de hacer relucir el yo;
 hasta que viendo lo que pretendías y quién estaba gobernándote,
 decidí pedirte que pararas, y te dije que te explicaría la razón en otra ocasión.
@@ -180,7 +180,7 @@ incluso antes de que me lo dijeras.
 _Mamá:_ Me refiero al espíritu maligno, que es el enemigo de todo lo bueno,
 y del que lees en las Escrituras como el malvado que, como león rugiente,
 anda alrededor buscando a quién devorar.
-El que se llama satanás, o el diablo, estaba guiándote a la necedad y al pecado.
+El que se llama Satanás, o el diablo, estaba guiándote a la necedad y al pecado.
 
 [.discourse-part]
 _María:_ ¿También está tan cerca de mí, mamá?
@@ -191,7 +191,7 @@ y siempre buscando exaltarte con pensamientos vanos acerca de ti misma,
 y haciéndote sentir ansiosa de ser notada, e infeliz cuando no logras hacerlo.
 
 [.discourse-part]
-_María:_ Pero mamá, ¿por qué es tan peligroso amarnos a nosotros mismos,
+_María:_ Pero, mamá, ¿por qué es tan peligroso amarnos a nosotros mismos,
 ya que no hay nadie tan cerca de nosotros para amar?
 
 [.discourse-part]
