@@ -22,7 +22,7 @@ que Charlotte exhibió imitando los movimientos de Laura Thomson.
 [.discourse-part]
 __Señora Allen__:--(esforzándose por no reírse).
 Charlotte, Charlotte, eso está muy mal.
-No deberías hacerlo, ¿no es cierto señorita Robson?
+No deberías hacerlo, ¿no es cierto, señorita Robson?
 
 [.discourse-part]
 __Señorita Robson__:--Creo que a Charlotte no le gustaría que la representaran de esa forma.
@@ -57,7 +57,7 @@ me ha visto hacer el ridículo como lo hace Laura Thomson.`"
 __Señorita Robson__:--No me gusta sentirme perpleja, especialmente por mis alumnas; porque,
 si ha de haber algo perplejo entre nosotras,
 creo que me corresponde a mí presentárselo a ellas.
-Así que creo, Charlotte, que debo darte la misión de resolver lo que te quiero decir.`"
+Así que creo, Charlotte, que debo darte la misión de resolver lo que te quiero decir.
 
 [.small-break]
 '''
@@ -156,7 +156,7 @@ debo retomar algunas circunstancias que tan sólo ocurrieron la semana anterior,
 y que solamente Charlotte y su institutriz sabían.
 
 Sucedió una mañana que una señora que pasó a la casa,
-llevaba puesto en su sombrero (como muchas damas lo hacen) algunas flores artificiales,
+llevaba puestas en su sombrero (como muchas damas lo hacen) algunas flores artificiales,
 adornos ostentosos a los que el señor Allen se oponía en lo particular;
 pues siempre que los veía decía que le parecía algo
 así como una ofensa a las hermosas flores,
@@ -212,7 +212,7 @@ Y así, se apresuró a ir a la habitación en la que dormían ella y su hermana,
 teniendo que pasar por la de la señorita Robson, que estaba contigua.
 
 Las flores que había reunido estaban todas enlazadas entre sí,
-y puestas en orden sobre el sombrero, y todas atadas ante al espejo,
+y puestas en orden sobre el sombrero, y todas atadas ante el espejo,
 y su sombrero de paja envuelto en ellas,
 cuando recordó que la señorita Smith también tenía un velo que cubría su rostro parcialmente.
 ¿Dónde iba a conseguir un velo?
@@ -246,7 +246,7 @@ imitar el comportamiento de alguna persona a la que haya deseado parecerse--en e
 ellos pueden entender tan bien como yo podría decirles,
 lo extremadamente ridícula que se veía. Solamente,
 les compartiré cómo concluyó el asunto,
-que ciertamente fue muy doloroso e inesperado para Charlotte, quién,
+que ciertamente fue muy doloroso e inesperado para Charlotte, a quien,
 en su afán por cumplir con su propósito,
 se le olvidó cerrar la puerta de la habitación de la señorita Robson.
 Por lo tanto, grande fue su sorpresa, cuando, al levantarse de su asiento,
@@ -265,7 +265,7 @@ pero antes de lo que Charlotte había calculado.
 Repitió, mientras se sentaba, en extrema perplejidad,
 cubriendo su rostro con ambas manos.
 
-"`Más bien, creo que yo debo decir, ¡Oh Charlotte!`", respondió la señorita Robson,
+"`Más bien, creo que yo debo decir, ¡Oh, Charlotte!,`" respondió la señorita Robson,
 permaneciendo inmóvil por unos momentos con gran asombro.
 Luego, mirándola seriamente, le dijo: "`¿Por qué te hiciste este ridículo sombrero,
 y por qué sacaste mi velo del armario?`"
@@ -276,7 +276,7 @@ comenzando a llorar amargamente,-- "`¡Estoy tan avergonzada!`"
 Las flores, y los adornos,
 y la forma de imitar el discurso de despedida de la señorita Smith,
 hablaron por sí solos; tampoco era algo que sorprendiera demasiado a la señorita Robson,
-quién había notado varias veces con preocupación,
+quien había notado varias veces con preocupación,
 la inclinación de Charlotte en deleitarse con las ropas finas y
 con las personas que actuaban según la moda prevaleciente,
 y también una tendencia (muy común en las jóvenes)
@@ -311,7 +311,7 @@ Ven, deshagámonos de estos adornos antes de que Harriet suba a cambiarse el ves
 
 "`¡Pasará mucho tiempo antes de que quiera volver a usar flores!`" pensó Charlotte, que,
 con una especie de desprecio por su propia insensatez,
-se quitó su adornado sombrero y comenzó a retirar todos su adornos.
+se quitó su adornado sombrero y comenzó a retirar todos sus adornos.
 
 Habría sido bueno que también hubiera pasado un largo tiempo antes
 de que volviera a sentir cualquier propensión hacia la imitación;
