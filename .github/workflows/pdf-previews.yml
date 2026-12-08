@@ -56,7 +56,8 @@ jobs:
             echo "::error::Expected one Prince for Books installer next to its engine; found ${#installers[@]}."
             exit 1
           fi
-          printf '\n' | sh "${installers[0]}" "$HOME"
+          # Older packages accept the install directory only through the prompt.
+          printf '%s\n' "$HOME" | sh "${installers[0]}"
           "$PRINCE_BIN" --version
           printf '%s\n' '<!doctype html><html><body><p>Prince for Books preview check</p></body></html>' \
             | "$PRINCE_BIN" --input=html - -o "$work_dir/smoke.pdf"
