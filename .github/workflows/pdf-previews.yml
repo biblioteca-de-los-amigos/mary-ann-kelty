@@ -5,7 +5,7 @@ on: [pull_request]
 jobs:
   pdfpreview:
     name: pdf-previews
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     if: github.ref != 'refs/heads/master'
     env:
       PRINCE_BIN: /home/runner/bin/prince-books
@@ -21,13 +21,46 @@ jobs:
       - name: install prince deps
         run: |
           sudo apt-get update
-          sudo apt-get install -y libgif7
-          sudo apt-get install -y libavif-dev
-      - name: download pdf binary
+          sudo apt-get install -y libgif7 libavif-dev libjpeg-turbo8
+      - name: Install and verify Prince for Books
+        shell: bash
         run: |
-          curl -s ${CLOUD_STORAGE_BUCKET_URL}/actions/${PRINCE_NAME}.tar.gz > ~/prince.tar.gz
-          tar -xvzf ~/prince.tar.gz -C ~ > /dev/null
-          printf "$HOME\n" | ~/${PRINCE_NAME}/install.sh
+          set -euo pipefail
+          if [[ -z "${CLOUD_STORAGE_BUCKET_URL:-}" ]]; then
+            echo "::error::The preview download URL is not configured for this run."
+            exit 1
+          fi
+          work_dir="$(mktemp -d "$RUNNER_TEMP/prince-preview.XXXXXX")"
+          trap 'rm -rf -- "$work_dir"' EXIT
+          mkdir "$work_dir/package"
+          if ! curl --fail --silent --show-error --location --retry 2 --connect-timeout 15 --max-time 120 \
+            --proto '=https' --proto-redir '=https' \
+            --output "$work_dir/prince.tar.gz" \
+            "${CLOUD_STORAGE_BUCKET_URL%/}/actions/${PRINCE_NAME}.tar.gz" 2>"$work_dir/download-error"; then
+            echo "::error::Could not download the configured Prince archive. Check its availability and access."
+            exit 1
+          fi
+          if ! tar -xzf "$work_dir/prince.tar.gz" -C "$work_dir/package" 2>"$work_dir/extract-error"; then
+            echo "::error::The downloaded Prince archive could not be extracted."
+            exit 1
+          fi
+          installers=()
+          while IFS= read -r -d '' candidate; do
+            package_dir="$(dirname "$candidate")"
+            engine="$package_dir/lib/prince-books/bin/prince-books"
+            if [[ -f "$engine" && ! -L "$engine" ]]; then
+              installers+=("$candidate")
+            fi
+          done < <(find "$work_dir/package" -type f -name install.sh -print0)
+          if (( ${#installers[@]} != 1 )); then
+            echo "::error::Expected one Prince for Books installer next to its engine; found ${#installers[@]}."
+            exit 1
+          fi
+          printf '\n' | sh "${installers[0]}" "$HOME"
+          "$PRINCE_BIN" --version
+          printf '%s\n' '<!doctype html><html><body><p>Prince for Books preview check</p></body></html>' \
+            | "$PRINCE_BIN" --input=html - -o "$work_dir/smoke.pdf"
+          test -s "$work_dir/smoke.pdf"
       - uses: 808sAndBR/file-changes-action@v1.2.5
       - name: create pdf previews
         uses: friends-library/dev/actions/ts-pack/actions/pdf@master
