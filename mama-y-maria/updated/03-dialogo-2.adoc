@@ -13,11 +13,11 @@ no te respondí, porque ya era muy tarde para entrar en una conversación;
 pero ahora me gustaría escuchar si esa es la única razón por la que deseas ser mayor.
 
 [.discourse-part]
-_María:_ ¡Oh no, mamá! Hay muchas otras razones por las que desearía ser mayor.
+_María:_ ¡Oh, no, mamá! Hay muchas otras razones por las que desearía ser mayor.
 Me gustaría ser tan grande como tú, para poder hacer lo que tú haces.
 
 [.discourse-part]
-_Mamá:_ Supongo te gustaría vestir como yo.
+_Mamá:_ Supongo que te gustaría vestir como yo.
 
 [.discourse-part]
 _María:_ Sí, creo que me gustaría.
@@ -27,11 +27,11 @@ _Mamá:_ ¿Y organizar la cena,
 y dirigir a los criados en lo que tienen que hacer?
 
 [.discourse-part]
-_María:_ Oh, sí mamá; me gustaría mucho eso.
+_María:_ Oh, sí, mamá; me gustaría mucho eso.
 A menudo juego que estoy organizando la cena.
 
 [.discourse-part]
-_Mamá:_ Entonces supongo, que tratas de fingir que eres yo,
+_Mamá:_ Entonces supongo que tratas de fingir que eres yo,
 y que haces las cosas como yo las hago.
 
 [.discourse-part]
@@ -70,13 +70,13 @@ Las niñas y los niños pequeños son muy propensos a ser extremadamente vanos y
 _María:_ ¿Qué significa ser ambicioso?
 
 [.discourse-part]
-_Mamá:_ Ser ambicioso,
+_Mamá:_ Ser ambicioso
 es estar ansioso por llamar la atención. ¿Nunca has visto
-a algún niño o niña que le guste llamar la atención?
+a algún niño o niña a quien le guste llamar la atención?
 
 [.discourse-part]
 _María:_ Oh,
-sí mamá. Mariana está punto de llorar cuando entra
+sí, mamá. Mariana está a punto de llorar cuando entra
 en la habitación y nadie se fija en ella.
 ¿No es eso una tontería? ¡Estoy segura de que a mí no me importaría!
 
@@ -87,7 +87,7 @@ ahora pareces bastante seria, querida.
 ¿Estás cansada de hablar conmigo?
 
 [.discourse-part]
-_María:_ Oh no mamá, no estoy cansada.
+_María:_ Oh, no, mamá, no estoy cansada.
 Pero, ¡estoy muy sorprendida de escucharte decir que Mariana es linda!
 
 [.discourse-part]
@@ -113,7 +113,7 @@ de que estás enfadada porque Mariana fue elogiada,
 ¿no es así?
 
 [.discourse-part]
-_María:_ Oh sí, mamá, de seguro lo estaría.
+_María:_ Oh, sí, mamá, de seguro lo estaría.
 
 [.discourse-part]
 _Mamá:_ Entonces, mi querida,
@@ -130,7 +130,7 @@ y también la luz verdadera que exhibe la oscuridad,
 y conduce al camino correcto para salir de ella.
 
 [.discourse-part]
-_María:_ No te entiendo mamá.
+_María:_ No te entiendo, mamá.
 
 [.discourse-part]
 _Mamá:_ Bueno, trataré de explicártelo;
@@ -145,7 +145,7 @@ Pregúntame, por favor.
 _Mamá:_ ¿No te molestaste, muchísimo, cuando te dije que Mariana era una niña muy linda?
 
 [.discourse-part]
-_María:_ Bueno mamá, sí, creo que me molesté bastante; ¡pero no te rías de mí!
+_María:_ Bueno, mamá, sí, creo que me molesté bastante; ¡pero no te rías de mí!
 
 [.discourse-part]
 _Mamá:_ No debes temer eso, mi niña. Si no conociera de un remedio para tu molestia,
@@ -174,7 +174,7 @@ _María:_ ¿Qué es eso, mamá?
 _Mamá:_ La luz verdadera, de la que te hablé ayer.
 Esta luz es lo bueno que te muestra que es muy vergonzoso
 molestarse porque escuchas que otra persona es elogiada,
-y que tienes motivos para temer que todos los que supieran de tu envidia,
+y que tienes motivos para temer que todos los que supieran de tu envidia
 te despreciarían por ello.
 Es esta luz verdadera la que te hace consciente de
 que mereces que se rían de ti por esto;
@@ -195,7 +195,7 @@ y voy y le digo a ella que había un ladrón en su casa; ¿crees que ella diría
 "`No te preocupes; no me importa si me roba o no`"?
 
 [.discourse-part]
-_María:_ No mamá, creo que ella estaría muy agradecida contigo,
+_María:_ No, mamá, creo que ella estaría muy agradecida contigo,
 y haría todo lo posible por atrapar al ladrón.
 
 [.discourse-part]
@@ -210,13 +210,13 @@ Verdaderamente, te robará todo el amor por tus amiguitos; porque,
 
 [.discourse-part]
 _María:_ ¡Oh, pero, mamá, ser elogiada por ser bonita!
-Te he escuchado a menudo decir, que es lamentable ser elogiada por ser linda,
+Te he escuchado a menudo decir que es lamentable ser elogiada por ser linda,
 o inteligente, o cualquier otra cosa por el estilo.
 
 [.discourse-part]
 _Mamá:_ Sí, María, eso creo.
-De hecho, me parece algo muy lamentable,
-que me pregunto ¿cómo puedes molestarte al oír que una niñita sea elogiada por su belleza?
+De hecho, me parece algo tan lamentable
+que me pregunto cómo puedes molestarte al oír que una niñita sea elogiada por su belleza.
 
 [.discourse-part]
 _María:_ ¡Oh, mamá! ¡Cómo expones lo que hay dentro de mí!
@@ -231,7 +231,7 @@ creo.
 
 [.discourse-part]
 _Mamá:_ Verdaderamente lo es.
-Se nos dice en las Escrituras, que "`engañoso es el corazón más que todas las cosas,
+Se nos dice en las Escrituras que "`engañoso es el corazón más que todas las cosas,
 y perverso.`"^
 footnote:[Jeremías 17:9]
 Puedes ver ahora cuán engañoso es el tuyo,
@@ -241,7 +241,7 @@ que estabas totalmente libre de la vanidad; mientras que,
 ahora descubres que la vanidad es la raíz de todos estos
 sentimientos malos de los que hemos estado hablando.
 Pues si no tuvieras vanidad, no querrías llamar la atención;
-y si no quisieras llamar la atención, no te molestaría que Mariana,
+y si no quisieras llamar la atención, no te molestaría que Mariana
 o cualquier otra persona fuera elogiada.
 Y si no tuvieras vanidad, no fingirías, en tu juego, ser una persona de importancia,
 ni te gustaría imaginar que estás ordenando la cena y dirigiendo a los criados, etc.
@@ -260,7 +260,7 @@ _María:_ Me gustaría, mamá;
 pues no entiendo completamente cómo ella aleja de mí ese sentimiento malo.
 
 [.discourse-part]
-_Mamá:_ Bueno, supón que cuando le diga a la Sra.
+_Mamá:_ Bueno, supón que, al decirle a la Sra.
 López que el ladrón está en su casa, ella me dijera:
 "`¿Qué puedo hacer para librarme de él?`" y yo le respondiera:
 "`No eres capaz de sacarlo tú sola; pero conozco a un amigo muy amable,

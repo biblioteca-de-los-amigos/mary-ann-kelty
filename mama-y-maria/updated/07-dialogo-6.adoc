@@ -9,7 +9,7 @@ ____
 [.discourse-part]
 _Mamá:_ María, ahora estoy lista para responder, según mi medida,
 la pregunta que me hiciste la otra noche, que si bien recuerdo,
-era ¿por qué es necesario controlar tu voluntad?
+era: ¿por qué es necesario controlar tu voluntad?
 
 [.discourse-part]
 _María:_ Sí,
@@ -64,7 +64,7 @@ _María:_ Me veo a mí misma.
 [.discourse-part]
 _Mamá:_ ¿Cómo es posible?
 No es posible que te veas a ti misma; pues,
-estás delante del espejo y lo que estas mirando es una figura de ti misma,
+estás delante del espejo y lo que estás mirando es una figura de ti misma,
 que mira en dirección opuesta.
 
 [.discourse-part]
@@ -78,7 +78,7 @@ y te satisfaces mucho (¡demasiado por desgracia!) al contemplarla.
 Casi nunca te cansas de mirar cómo lucen tus rizos, y cómo tu...
 
 [.discourse-part]
-_María:_ Oh mamá,
+_María:_ Oh, mamá,
 sé que esas son cosas muy tontas; por favor,
 háblame de alguna otra cosa más. Ya entendí lo que es una imagen.
 
@@ -87,7 +87,7 @@ _Mamá:_ Sabes lo que es una imagen humana, querida hija, que es la imagen que l
 pero no tengo palabras suficientes que puedan expresarte cuál fue
 esa imagen que Adán llevó antes de desobedecer a Dios y perderla.
 Basta con decir que era la imagen de Dios--¡toda gloriosa, hermosa,
-majestuosa y divina! --de modo que se le permitió, o, mejor dicho,
+majestuosa y divina!--de modo que se le permitió, o, mejor dicho,
 fue _creado con el propósito_ de deleitarse en ella;
 porque cuando se deleitaba en esta imagen, se deleitaba en Dios, a quien se asemejaba.
 Si no fuéramos criaturas caídas y pecaminosas,
@@ -110,7 +110,7 @@ que hay en tu mente durante la mayor parte del día;
 y sería muy peligroso para ti y para todos los demás,
 si no se mantiene sometido bajo el cuidado y la instrucción de otros; y espero que,
 en cierta medida, con tus propios esfuerzos tú también lo resistas.
-Aún con todas las enseñanzas que recibes, todas las restricciones que se te imponen,
+Aun con todas las enseñanzas que recibes, todas las restricciones que se te imponen,
 tu voluntad considera muy difícil pensar en Dios,
 y aún más difícil deleitarse en Él. ¿No es este el caso?
 
@@ -135,12 +135,12 @@ que fue como si Dios le hubiera dicho,
 "`Te enviaré a un Amigo que te librará de esta naturaleza de serpiente malvada,
 que has traído sobre ti al desobedecer Mis mandamientos.`"
 Este gran redentor no vendría al mundo hasta varios cientos de años después;
-pero una medida de Su santo Espíritu le fue dada a Adán,^
-footnote:[Ver Génesis 3:15; Deuteronomio 30:14; Job 32:8; Ecclesiastes 3:11; Miqueas 6:8;
+pero una medida de Su Santo Espíritu le fue dada a Adán,^
+footnote:[Ver Génesis 3:15; Deuteronomio 30:14; Job 32:8; Eclesiastés 3:11; Miqueas 6:8;
 Juan 1:9; Romanos 1:19]
 como su ayuda y liberación de esa naturaleza malvada
-que había obtenido al satisfacer su propia voluntad,
-y comido del fruto prohibido.
+que había obtenido al satisfacer su propia voluntad
+y comer del fruto prohibido.
 
 [.discourse-part]
 _María:_ Oh, mamá,
@@ -157,7 +157,7 @@ y que te hubiera provisto de todo lo posible que pudiera pensar para tu satisfac
 y que te dijera: "`María, puedes comer de cualquier fruto que quieras;
 pero no comas de tal árbol, porque lo que tomes de él,
 te envenenará.`" Y supongamos que despreciaras lo que hubiera provisto
-para tu felicidad y tomaras del árbol envenenado--¿no estarías
+para tu felicidad y tomaras del árbol envenenado, ¿no estarías
 mostrando una actitud muy egoísta que nace de tu propia voluntad?
 
 [.discourse-part]
@@ -182,7 +182,7 @@ y no desear más de lo que se me hubiera dado.
 [.discourse-part]
 _Mamá:_ Entonces, si encontraras, tan pronto como hubieras comido del fruto envenenado,
 que tus pensamientos hermosos, felices y buenos se hubieran ido,
-y que en su lugar habrías obtenido un montón de pensamientos oscuros,
+y que en su lugar hubieras obtenido un montón de pensamientos oscuros,
 codiciosos y avariciosos,
 ¿no crees que tendrías justo lo que te merecías y que lo habrías ocasionado tú misma?
 
@@ -195,7 +195,7 @@ _Mamá:_ Entonces, ahora puedes comprender por qué el castigo de Adán fue tan 
 y ciertamente,
 no podría haber tenido una consecuencia mayor que la de perder
 una naturaleza tan bendita y feliz por una malvada en su lugar.
-Pero, aún en esta infeliz condición, a la bondad de Dios le plació acudir en su ayuda,
+Pero, aun en esta infeliz condición, a la bondad de Dios le plació acudir en su ayuda,
 devolviéndole una pequeña semilla o medida de esa bendita naturaleza que había perdido.
 Fue puesta en su corazón y está puesta en el corazón de todos,
 para que nos enseñe lo que es bueno.
@@ -228,7 +228,7 @@ quien en las Escrituras es llamado el segundo Adán,
 porque Él repara todo el daño que el primer Adán ha causado.
 
 [.discourse-part]
-_María:_ ¡Cómo es que Él hace eso, mamá!
+_María:_ ¿Cómo es que Él hace eso, mamá?
 
 [.discourse-part]
 _Mamá:_ Haciendo que la naturaleza mala vuelva a ser buena nuevamente.
