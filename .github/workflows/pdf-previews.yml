@@ -62,6 +62,12 @@ jobs:
             | "$PRINCE_BIN" --input=html - -o "$work_dir/smoke.pdf"
           test -s "$work_dir/smoke.pdf"
       - uses: 808sAndBR/file-changes-action@v1.2.5
+      - name: Render an existing sample on the preview repair branch
+        if: github.head_ref == 'preview-fix-prince-installer'
+        run: |
+          test -f mama-y-maria/updated/01-prefacio.adoc
+          printf '%s\n' '["mama-y-maria/updated/01-prefacio.adoc"]' > "$HOME/files.json"
+          printf '%s\n' '[]' > "$HOME/files_removed.json"
       - name: create pdf previews
         uses: friends-library/dev/actions/ts-pack/actions/pdf@master
         with:
